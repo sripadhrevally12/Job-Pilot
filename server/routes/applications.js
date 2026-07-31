@@ -51,7 +51,7 @@ router.put('/:id', async (req, res) => {
     const app = await Application.findOneAndUpdate(
       { _id: req.params.id, user: req.userId },
       req.body,
-      { new: true }
+     { returnDocument: 'after' }
     );
     if (!app) return res.status(404).json({ message: 'Application not found' });
     res.json(app);

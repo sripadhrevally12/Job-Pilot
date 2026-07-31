@@ -10,6 +10,7 @@ app.use(express.json());
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/applications', require('./routes/applications'));   
+app.use('/api/ai', require('./routes/ai'));
 
 mongoose.connect(process.env.MONGO_URI)
   .then(() => console.log('MongoDB connected'))
