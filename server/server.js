@@ -7,7 +7,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-app.use('/api/auth', require('./routes/auth'));
+
 app.use('/api/auth', require('./routes/auth'));
 app.use('/api/applications', require('./routes/applications'));   
 app.use('/api/ai', require('./routes/ai'));
